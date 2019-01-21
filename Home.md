@@ -2,3 +2,7 @@
 
 * Learning Wasserstein Embeddings
 * Learning Entropic Wasserstein Embeddings
+
+* Shortest Path on Manifold
+* Geodesic Distance Computation on 3-D Meshes
+
